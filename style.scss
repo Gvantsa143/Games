@@ -1,0 +1,52 @@
+.text-cont{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+
+    $bg: purple;
+
+    .card{
+        width: 30rem;
+        background-color: $bg;
+    }
+    button{
+        &:hover{
+            background-color: purple;
+    }
+    }
+    
+
+    img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+}
+
+article{
+    display: block;
+    width: 70%;
+    height: 7rem;
+    background-color: purple;
+    
+    // @include df-c();
+    @include df-custom(flex-end, center);
+
+    span{
+        display: inline-block;
+        width: 30px;
+    }
+}
+
+@mixin df-c(){
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin df-custom($jc, $ai){
+    display: flex;
+    justify-content: $jc;
+    align-items: $ai;
+}

@@ -1,25 +1,2 @@
-*{
-    box-sizing: border-box;
-    margin: 0px;
-    padding: 0px;
-}
 
-form{
-    width: 200px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-body{
-    background-color: rgb(182, 149, 212);
-}
-
-button{
-    background-color: rgb(44, 17, 70);
-}
-
-p{
-    display: none;
-}
 
