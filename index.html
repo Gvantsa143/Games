@@ -1,34 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=n , initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style1.css">
-</head>
-<section class="text-cont"> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Vault</title>
 
-       <div class="card card1">
-        <img src="images/2033.jpeg" alt="Metro2033">
-        <p>Metro 2033</p>
-        <button>Buy</button>
-       </div>
-       <div class="card card2">
-        <img src="images/2034.jpeg" alt="Metro2034">
-        <p>Metro 2034</p>
-        <button>buy</button>
-       </div>
-       <div class="card card3">
-        <img src="images/2035.jpeg" alt="Metro2035">
-        <p>Metro 2035</p>
-        <button>buy</button>
-       </div>
-    </p>
-    </section>
-    <!-- <article> 
-        <span> Metro 2033 is a 2002 post-apocalyptic fiction novel by Russian author Dmitry Glukhovsky. <br> It is set within the Moscow Metro, where the last survivors hide after a global nuclear holocaust. <br> It has been followed by two sequels, Metro 2034 and Metro 2035, and spawned the Metro media franchise. <br> The book's English edition was published as a tie-in with its video game adaptation in 2010.
-            </span>
-        
-    </article> -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #7c6cff;
+      --radius-card: 16px;
+    }
+  </style>
+  <style>
+    @keyframes pulse-soft {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.05); }
+    }
+  </style>
+
+</head>
+<!-- Mobile first nishnavs rom jer telefonze vsazgvravt saits da shemdgeg destkopistvis vcvlit zomebs -->
+<body class="bg-gray-900 text-white">
+  
+  <main class="max-w-5xl mx-auto p-4">
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <div class="p-4 border border-gray-200 rounded-xl shadow-md bg-gray-800">
+        <h3 class="text-xl font-bold mb-2">Metro 2033</h3>
+        <p class="mb-4 text-gray-300">Survive in the dark tunnels of the Moscow metro, where bullets are money.</p>
+        <button class="px-4 py-2 bg-orange-700 text-white rounded-lg hover:bg-orange-600">Enter the Tunnels</button>
+      </div>
+      <div class="p-4 border border-gray-200 rounded-xl shadow-md bg-gray-800">
+        <h3 class="text-xl font-bold mb-2">League of Legends</h3>
+        <p class="mb-4 text-gray-300">A 5v5 team game where you pick a champion and destroy the enemy Nexus.</p>
+        <button class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-500">Pick a Champion</button>
+      </div>
+      <div class="p-4 border border-gray-200 rounded-xl shadow-md bg-gray-800">
+        <h3 class="text-xl font-bold mb-2">Alice: Madness Returns</h3>
+        <p class="mb-4 text-gray-300">A dark Wonderland where Alice fights monsters and finds her lost memories.</p>
+        <button class="px-4 py-2 bg-rose-600 text-white rounded-lg hover:bg-rose-500">Fall down the hole</button>
+      </div>
+
+      <div class="p-4 border border-gray-200 rounded-xl shadow-md bg-gray-800">
+        <h3 class="text-xl font-bold mb-2">Minecraft</h3>
+        <p class="mb-4 text-gray-300">Build anything from blocks, mine resources and survive the night.</p>
+        <button class="px-4 py-2 bg-emerald-600 text-white rounded-lg hover:bg-emerald-500">Start a new world</button>
+      </div>
+    </div>
+    <h2 id="buttons" class="text-3xl font-bold mt-12 mb-6"></h2>
+    <div class="flex gap-4 mb-6">
+      <button class="px-5 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 disabled:opacity-50 disabled:cursor-not-allowed">Join Lobby</button>
+      <button disabled class="px-5 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 disabled:opacity-50 disabled:cursor-not-allowed">Servers Offline</button>
+    </div>
+
+    <a href="#" class="group flex items-center gap-4 p-4 border border-gray-200 rounded-xl w-fit">
+      <h3 class="font-bold group-hover:text-blue-400">Minecraft Wiki</h3>
+      <span class="transition group-hover:translate-x-1">→</span>
+    </a>
+    <div id="theme" class="mt-5 mb-10 p-4 ">
+      <button class="px-5 py-4 bg-brand text-white font-bold rounded-card animate-[pulse-soft_2s_ease-in-out_infinite]">Claim your rewards</button>
+    </div>
+  </main>
 </body>
 </html>
